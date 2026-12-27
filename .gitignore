@@ -1,0 +1,36 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+out/
+
+# Local configuration
+local.properties
+
+# Signing keys
+*.jks
+*.keystore
+key.properties
+
+# Secrets
+secrets.properties
+.env
+.env.*
+
+# Kotlin
+.kotlin/
+
+# Logs
+*.log
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
